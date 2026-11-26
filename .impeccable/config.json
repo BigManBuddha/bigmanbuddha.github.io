@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "site/index.html"
+        ],
+        "createdAt": "2026-11-26T17:29:50.084Z",
+        "reason": "Claude triage: .faq is a ruled list (2px ink top rule, 1px soft row rules, no side borders or fill) per DESIGN.md's ruled-list rule; 18px vertical padding, nothing to inset horizontally"
+      }
+    ]
+  }
+}
