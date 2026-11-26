@@ -144,7 +144,7 @@ it and unlocks. The domain itself never "links" to Stripe.
 
 ## 10. Marketing site live
 
-The site is `~/Projects/Slate/site/` (`index.html`, `privacy.html`, `style.css`).
+The site is `site/` in this repo (`index.html`, `privacy.html`, `style.css`).
 Links are plain text, so use find and replace across both HTML files:
 
 | Find | Replace with | Where |
@@ -196,7 +196,7 @@ Your audience holds sensitive client data, so this is the part they'll scrutinis
 ## Log
 
 ### 26 Nov 2026
-- Collated everything into `~/Projects/Slate/`: `app/` (this repo), `site/`, `docs/`, `archive/`.
+- Collated everything into `~/Projects/Slate/`: `app/` (this repo, now including the marketing site in `site/`), `docs/`, `archive/`.
 - App: trial users never see the PIN screen; licensed users choose PIN or no PIN on first run;
   sample clients and waitlist entries are read-only in the trial; Week view cut from 5 figures
   to 3; "families" wording made profession-neutral.

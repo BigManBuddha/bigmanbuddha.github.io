@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slate · Caseload management for solo practitioners</title>
+  <meta name="description" content="Slate gets your caseload out of your head and onto one page. Built for solo practitioners who book clients in blocks of sessions. Your data never leaves your device.">
+  <link rel="icon" type="image/svg+xml" href="img/icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!--
+  SLATE MARKETING PAGE
+
+  Links to update (use find & replace):
+    Buy button  → https://buy.stripe.com/REPLACE_WITH_PAYMENT_LINK   (your Stripe Payment Link)
+    The app     → https://slate.pages.dev                             (where Slate is hosted)
+    Contact     → joel.thunderbolt@icloud.com
+
+  Files: style.css (all styling), img/ (screenshots + icon), fonts/ (Schibsted Grotesk).
+  Sections: who, how, features, data, pricing, questions.
+  Also privacy.html (draft: fill the [BRACKETED] parts, then have it checked).
+-->
+
+<body>
+<div class="page">
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <a class="brand" href="#top">
+      <span class="mark">S</span>
+      <span class="wordmark">Slate</span>
+    </a>
+    <nav class="site-nav">
+      <a href="#how">How it works</a>
+      <a href="#data">Your data</a>
+      <a href="#questions">Questions</a>
+      <a href="#pricing">Pricing</a>
+      <a class="button" href="https://slate.pages.dev">Try free</a>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section id="top" class="hero">
+    <h1>Get your caseload out of your head.</h1>
+    <p class="lead">
+      Slate puts every client, every block that's ending and every free slot on one page.
+      Keeping on top of it becomes a 30-minute job, once a week.
+    </p>
+    <div class="buttons">
+      <a class="button button-buy button-lg" href="https://buy.stripe.com/REPLACE_WITH_PAYMENT_LINK">Buy Slate · £70</a>
+      <a class="button button-lg" href="https://slate.pages.dev">Try it free with sample data</a>
+    </div>
+    <p class="small">One payment. No subscription. No account. Your data never leaves your device.</p>
+  </section>
+
+  <figure class="screenshot">
+    <img src="img/week.png" width="2560" height="1640"
+         alt="Slate's This week screen: six clients need action, slots used against target, and the earliest start for each frequency">
+  </figure>
+
+  <!-- ===== 01 Who it's for ===== -->
+  <section id="who" class="section split">
+    <div class="split-side">
+      <h2>Solo professionals with a full diary and only so many slots.</h2>
+    </div>
+    <div class="split-main">
+      <p class="body-lg">
+        Speech and language therapists, tutors, OTs, physios, coaches, music teachers: anyone who sees
+        clients one-to-one, books them in blocks of sessions and has limited capacity each week.
+      </p>
+      <ul class="dash-list">
+        <li>You work alone, or in a small practice where everyone manages their own caseload.</li>
+        <li>Clients come for a block of sessions, then decide whether to carry on.</li>
+        <li>You have a set number of slots a week, and a waitlist for when one frees up.</li>
+        <li>You hold sensitive information and want it kept on your own device.</li>
+      </ul>
+      <p class="muted">
+        Slate isn't a diary, a notes system or an invoicing tool. It does one job: shows who needs
+        what from you, and whether you have room for someone new.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== 02 How it works ===== -->
+  <section id="how" class="section">
+    <h2>Set it up once. Then it's half an hour a week.</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>Add your clients once</h3>
+        <p>
+          Their frequency, when their block started and how many sessions it has. Slate works out
+          how many sessions are left, when each block ends and how much of a slot each client takes up.
+        </p>
+      </div>
+      <div class="step">
+        <h3>Do the weekly review</h3>
+        <p>
+          A short guided routine shows whose block is ending, who hasn't replied, how full you are
+          and who on your waitlist is due a check-in. It takes about 30 minutes.
+        </p>
+      </div>
+      <div class="step">
+        <h3>Act in one click</h3>
+        <p>
+          Invite a client back, chase a reply or release a slot. Slate writes the message from your
+          own template for you to copy into an email or text, then updates your caseload.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 03 What's in it ===== -->
+  <section id="features" class="section">
+    <h2>Your whole caseload, readable at a glance.</h2>
+    <p class="body-lg narrow">
+      Colour means one thing: red needs you now, yellow is coming up or waiting on a reply, green is fine.
+    </p>
+
+    <div class="gallery">
+      <figure class="gallery-wide">
+        <div class="screenshot">
+          <img src="img/forecast.png" width="2560" height="1640"
+               alt="Forecast: slots used week by week against the target, and the earliest start date for each frequency">
+        </div>
+        <figcaption>Forecast: when slots free up, weeks ahead.</figcaption>
+      </figure>
+      <figure class="gallery-phone">
+        <div class="screenshot">
+          <img src="img/phone.png" width="1170" height="2480" alt="Slate on a phone: This week, with clients needing action">
+        </div>
+        <figcaption>The same caseload on your phone. Install it on a computer, iPad or iPhone; it works offline.</figcaption>
+      </figure>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <h3>This week</h3>
+        <p>What needs deciding now, slots used against your target, and whether you can take someone new.</p>
+      </div>
+      <div class="feature">
+        <h3>Forecast</h3>
+        <p>Up to 26 weeks ahead. See when slots free up and the earliest date you can safely offer each frequency.</p>
+      </div>
+      <div class="feature">
+        <h3>Waitlist</h3>
+        <p>Who's waiting and for what, with a reminder to check in once two weeks have passed.</p>
+      </div>
+      <div class="feature">
+        <h3>Messages</h3>
+        <p>Your own templates for invitations, chases and offers, with names and dates filled in.</p>
+      </div>
+      <div class="feature feature-full">
+        <h3>Backups you control</h3>
+        <p>
+          Export your caseload to a file whenever you like. On Chrome and Edge, Slate can also save every
+          change to a file on your computer automatically. The backup goes where you put it and nowhere else.
+          Keep it out of cloud-synced folders such as Dropbox or iCloud Drive, and your clients' data stays with you.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Data protection (dark band) ===== -->
+  <section id="data" class="data-band">
+    <h2 class="h2-xl">Your clients' data never leaves your device.</h2>
+    <p class="lead lead-light">
+      Slate is a website that runs in your browser and saves everything there, on your own device.
+      There's no account and no database. I never receive your clients' information, so there is
+      nothing of theirs for me to lose, sell or hand over.
+    </p>
+
+    <h3 class="band-head">Where everything goes</h3>
+    <div class="flow" role="table" aria-label="Where each kind of data is kept and who can see it">
+      <div class="flow-row flow-head" role="row">
+        <span role="columnheader">What</span><span role="columnheader">Where it's kept</span><span role="columnheader">Who can see it</span>
+      </div>
+      <div class="flow-row" role="row">
+        <span role="cell"><b>Clients, waitlist, notes and templates</b></span>
+        <span role="cell">In your browser's storage, on this device only.</span>
+        <span role="cell">You.</span>
+      </div>
+      <div class="flow-row" role="row">
+        <span role="cell"><b>Backup files</b></span>
+        <span role="cell">Wherever you choose to save them.</span>
+        <span role="cell">You, and anyone with access to that folder.</span>
+      </div>
+      <div class="flow-row" role="row">
+        <span role="cell"><b>Your licence key and a random device ID</b></span>
+        <span role="cell">Sent once, when you unlock Slate, to check the key.</span>
+        <span role="cell">Me. It contains nothing about your clients.</span>
+      </div>
+      <div class="flow-row" role="row">
+        <span role="cell"><b>Your name, email and card</b></span>
+        <span role="cell">Stripe, when you buy.</span>
+        <span role="cell">Stripe. I receive your name and email, never your card.</span>
+      </div>
+      <div class="flow-row" role="row">
+        <span role="cell"><b>Opening Slate</b></span>
+        <span role="cell">Your browser downloads the app and, about once an hour, checks for a newer version.</span>
+        <span role="cell">Downloads only. Nothing about you or your clients is uploaded.</span>
+      </div>
+    </div>
+
+    <div class="promises">
+      <div class="promise-group">
+        <h3>What Slate does</h3>
+        <dl>
+          <dt>Sends nothing anywhere.</dt>
+          <dd>No cloud service, analytics tool or third party receives your clients' information. There are no cookies and no tracking.</dd>
+          <dt>Keeps me out.</dt>
+          <dd>There's nowhere for me to look. Your caseload exists only on your device.</dd>
+        </dl>
+      </div>
+      <div class="promise-group">
+        <h3>What you do</h3>
+        <dl>
+          <dt>Secure the device.</dt>
+          <dd>Use a passcode and disk encryption, keep it updated and don't share the login. Your records are as safe as the device.</dd>
+          <dt>Record only what you need.</dt>
+          <dd>Initials or a client ID work as well as full names, and expose less if a device is lost.</dd>
+          <dt>Keep a backup.</dt>
+          <dd>Clearing your browser's data deletes your caseload. Export a backup regularly and store it somewhere you control.</dd>
+        </dl>
+      </div>
+    </div>
+
+    <p class="fine-print">
+      <b>Check it yourself:</b> open your browser's developer tools, choose the Network tab and use Slate.
+      You'll see the app load, an occasional version check, and nothing that carries your clients' data.
+    </p>
+  </section>
+
+  <!-- ===== 05 Pricing ===== -->
+  <section id="pricing" class="section split pricing">
+    <div class="split-side">
+      <div class="price">£70.</div>
+      <p class="price-sub">Paid once.</p>
+      <div class="buttons">
+        <a class="button button-buy button-lg" href="https://buy.stripe.com/REPLACE_WITH_PAYMENT_LINK">Buy Slate</a>
+      </div>
+    </div>
+    <div class="split-main">
+      <dl class="terms">
+        <div><dt>Subscription</dt><dd>None</dd></div>
+        <div><dt>Devices per licence</dt><dd>One</dd></div>
+        <div><dt>Unlocks</dt><dd>Straight after payment</dd></div>
+        <div><dt>Refunds</dt><dd>14 days, no questions</dd></div>
+      </dl>
+      <div class="try">
+        <h3>Try it first</h3>
+        <p>Open Slate and explore a full sample caseload. Everything works; you only need a licence to add and edit your own clients.</p>
+        <a class="button" href="https://slate.pages.dev">Try it free</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Questions ===== -->
+  <section id="questions" class="section split no-rule">
+    <div class="split-side">
+      <h2 class="h2-sm">Data protection questions</h2>
+      <p class="muted">Written for UK practitioners. This is how Slate works, not legal advice.</p>
+    </div>
+    <div class="split-main faq">
+      <details open>
+        <summary>Does using Slate make me GDPR compliant?</summary>
+        <p>No tool can do that on its own; compliance is about how you work. What Slate does is keep it simple. Your clients' data isn't sent to or stored by anyone else, so there's no third-party processor to check and no data-sharing agreement to sign.</p>
+        <p>You remain the data controller, as you would be with paper notes, so the usual responsibilities still apply: keep your device secure, record only what you need, and don't keep records longer than necessary.</p>
+      </details>
+      <details>
+        <summary>Do I need a data processing agreement with Slate?</summary>
+        <p>No. You need one when a supplier processes personal data on your behalf. Slate never receives your clients' data, so I'm not a processor of it.</p>
+      </details>
+      <details>
+        <summary>What if my laptop or phone is lost or stolen?</summary>
+        <p>The records are as safe as the device. A passcode and disk encryption (FileVault on a Mac, BitLocker on Windows; iPhones and iPads encrypt by default) protect them. Slate's optional PIN is a privacy screen on top, not encryption.</p>
+        <p>As with paper notes, a lost device may be a personal data breach. You decide whether it puts clients at risk and, if it does, report it to the ICO within 72 hours.</p>
+      </details>
+      <details>
+        <summary>Can I use Slate on a shared computer?</summary>
+        <p>Only with your own login. Anyone who can open your browser profile can open Slate, so use a device account that's yours alone, and turn on the PIN.</p>
+      </details>
+      <details>
+        <summary>A client asks for their data, or asks me to delete it. What do I do?</summary>
+        <p>Everything Slate holds about a client is on their record, so you can read it out or export a backup. Deleting the client removes them from this device. Remember to delete them from any backup files too.</p>
+      </details>
+      <details>
+        <summary>How long should I keep records?</summary>
+        <p>Follow your professional body's guidance. Slate helps by flagging discharged clients after six months so you can review them and delete what you no longer need.</p>
+      </details>
+      <details>
+        <summary>Does Slate use cookies, analytics or tracking?</summary>
+        <p>No. Neither this website nor the app uses cookies, analytics or tracking. The full list of what leaves your device is in <a href="#data">Where everything goes</a>, and the <a href="privacy.html">privacy notice</a> covers what I hold about buyers.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="brand">
+      <span class="mark mark-sm">S</span>
+      <span class="wordmark-sm">Slate</span>
+      <span>© 2026</span>
+    </div>
+    <a href="privacy.html">Privacy notice</a>
+    <span>Questions or refunds: <a href="mailto:joel.thunderbolt@icloud.com">joel.thunderbolt@icloud.com</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
