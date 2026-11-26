@@ -76,7 +76,7 @@ function saveActivation(a: Activation): void {
 
 /* ---------- signature check (offline) ---------- */
 
-function fromBase64Url(s: string): Uint8Array {
+function fromBase64Url(s: string): Uint8Array<ArrayBuffer> {
   const b64 = s.replace(/-/g, '+').replace(/_/g, '/');
   return Uint8Array.from(atob(b64), (c) => c.charCodeAt(0));
 }

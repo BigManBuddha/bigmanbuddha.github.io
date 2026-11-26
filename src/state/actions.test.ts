@@ -189,8 +189,7 @@ describe('derived figures', () => {
     expect(d.urgent.length).toBeGreaterThan(0);
     expect(d.badges.week).toBe(d.urgent.length);
     const stats = weekStats(d);
-    expect(stats.map((x) => x.label)).toEqual(['Slots used', 'Safe to offer', 'Act now', 'Awaiting reply', 'Waitlist due']);
-    expect(stats[2].tone).toBe('red');
+    expect(stats.map((x) => x.label)).toEqual(['Slots used', 'Safe to offer', 'Awaiting reply']);
   });
 
   it('every sample client computes without error', () => {

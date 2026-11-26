@@ -49,9 +49,9 @@ export function sampleCaseload(today: Date): { clients: Client[]; waitlist: Wait
   });
 
   const waitlist: WaitlistEntry[] = [
-    waiting('The Okafor family', 'Weekly', -30, -16, 'Keen for a weekly slot as soon as one opens'),
-    waiting('Family H', 'Fortnightly', -40, -25, 'Overdue a check-in'),
-    waiting('Family G', 'Weekly', -20, -5, 'Offered a slot next month'),
+    waiting('Amara O.', 'Weekly', -30, -16, 'Keen for a weekly slot as soon as one opens'),
+    waiting('Harriet P.', 'Fortnightly', -40, -25, 'Overdue a check-in'),
+    waiting('George T.', 'Weekly', -20, -5, 'Offered a slot next month'),
     waiting('Baby Rowan', 'Monthly', -10, -3, 'Early days — happy to wait'),
   ];
 

@@ -13,6 +13,7 @@ export function PinSettings() {
   const [draft, setDraft] = useState('');
   const [error, setError] = useState('');
   const hasPin = !!state.pin;
+  const trial = state.licence === 'trial';
 
   const save = async (e: FormEvent) => {
     e.preventDefault();
@@ -25,8 +26,11 @@ export function PinSettings() {
     <SettingsRow
       title="PIN lock"
       badge={hasPin && <OnBadge />}
-      description="Asks for a PIN each time Slate opens. It's a privacy screen, not encryption; your device password is what protects the data."
+      description={trial
+        ? "Asks for a PIN each time Slate opens. It's off while you're trying Slate with sample data, and you can turn it on once you add your own clients."
+        : "Asks for a PIN each time Slate opens. It's a privacy screen, not encryption; your device password is what protects the data."}
     >
+      {!trial && <>
       {setupOpen && !hasPin && (
         <form className={screen.buttonRow} onSubmit={save}>
           <TextInput
@@ -50,6 +54,7 @@ export function PinSettings() {
           : <Button onClick={() => { setSetupOpen((o) => !o); setDraft(''); setError(''); }}>{setupOpen ? 'Cancel' : 'Set a PIN lock'}</Button>}
         {hasPin && <Button onClick={act.lock}>Lock now</Button>}
       </div>
+      </>}
     </SettingsRow>
   );
 }

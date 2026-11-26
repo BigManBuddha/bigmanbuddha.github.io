@@ -15,6 +15,7 @@ type Control = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
 export function ClientPanel({ client }: { client: Client | null }) {
   const { state, act, today } = useSlate();
   const [draft, setDraft] = useState<ClientDraft>(() => (client ? { ...client } : newClientDraft(today)));
+  const sample = state.licence === 'trial';
   const isNew = !client;
 
   const bind = (key: keyof ClientDraft) => ({
@@ -26,10 +27,17 @@ export function ClientPanel({ client }: { client: Client | null }) {
 
   return (
     <Panel
-      title={isNew ? 'Add client' : 'Edit client'}
+      title={sample ? 'Sample data' : isNew ? 'Add client' : 'Edit client'}
+      notice={sample && 'This is sample data, so it can\'t be edited. Buy Slate to add and edit your own clients.'}
+      readOnly={sample}
       onClose={act.closePanel}
       footer={(
-        <>
+        sample ? (
+          <>
+            <Button onClick={act.closePanel}>Close</Button>
+            <Button variant="primary" onClick={act.openLicence}>Buy or enter a licence key</Button>
+          </>
+        ) : <>
           {!isNew && <FooterStart><Button variant="danger" onClick={remove}>Delete</Button></FooterStart>}
           <Button onClick={act.closePanel}>Cancel</Button>
           <Button variant="primary" onClick={() => act.saveClient(draft)}>Save</Button>

@@ -74,14 +74,10 @@ export interface StatData {
 export function weekStats(d: DerivedView): StatData[] {
   const diff = d.target - d.usedNow;
   const usedSub = diff > 0 ? `${trimNum(diff)} under target` : diff < 0 ? `${trimNum(-diff)} over target` : 'Exactly at target';
-  const need = d.urgent.length;
-  const due = d.waitDue.length;
   return [
     { label: 'Slots used', value: trimNum(d.usedNow), unit: `of ${d.target}`, sub: usedSub, tone: capacityTone(d.usedNow, d.target), barPct: d.target ? (d.usedNow / d.target) * 100 : 0 },
     { label: 'Safe to offer', value: trimNum(d.freeNow), unit: 'slots', sub: d.freeNow > 0 ? 'You can take someone new' : 'No space to promise this week', tone: d.freeNow > 0 ? 'green' : 'grey' },
-    { label: 'Act now', value: String(need), unit: plural(need, 'client', 'clients'), sub: need > 0 ? 'Blocks ending or replies overdue' : 'Nothing urgent', tone: need > 0 ? 'red' : 'green' },
-    { label: 'Awaiting reply', value: String(d.holdingCount), unit: 'held', sub: 'Slots held until families reply', tone: d.holdingCount > 0 ? 'amber' : 'grey' },
-    { label: 'Waitlist due', value: String(due), unit: plural(due, 'family', 'families'), sub: 'Not contacted for 2+ weeks', tone: due > 0 ? 'amber' : 'grey' },
+    { label: 'Awaiting reply', value: String(d.holdingCount), unit: 'held', sub: 'Slots held until clients reply', tone: d.holdingCount > 0 ? 'amber' : 'grey' },
   ];
 }
 

@@ -15,10 +15,12 @@ interface PanelProps {
   width?: number;
   /** Red edge and title, for destructive actions. */
   danger?: boolean;
+  /** Show the fields but block every edit (sample data during the trial). */
+  readOnly?: boolean;
 }
 
 /** Slides in from the right over the current screen. Escape or the backdrop closes it. */
-export function Panel({ title, subtitle, notice, footer, children, onClose, width = 560, danger }: PanelProps) {
+export function Panel({ title, subtitle, notice, footer, children, onClose, width = 560, danger, readOnly }: PanelProps) {
   useEscape(onClose);
   return (
     <div className={styles.root}>
@@ -38,7 +40,9 @@ export function Panel({ title, subtitle, notice, footer, children, onClose, widt
           <Button variant="link" onClick={onClose}>Close</Button>
         </header>
         {notice && <div className={styles.notice}>{notice}</div>}
-        <div className={styles.body}>{children}</div>
+        <div className={styles.body}>
+          {readOnly ? <fieldset className={styles.readOnly} disabled>{children}</fieldset> : children}
+        </div>
         <footer className={styles.foot}>{footer}</footer>
       </aside>
     </div>

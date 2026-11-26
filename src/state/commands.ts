@@ -44,7 +44,10 @@ export function createCommands({ update, get, autosave }: CommandDeps) {
       if (!client && !requireLicence('Adding your own clients needs a licence.')) return;
       update(() => ({ panel: { kind: 'client', client } }));
     },
-    saveClient(draft: ClientDraft) { update((s) => A.saveClient(s, draft)); },
+    saveClient(draft: ClientDraft) {
+      if (!requireLicence('Editing clients needs a licence.')) return;
+      update((s) => A.saveClient(s, draft));
+    },
     deleteClient(id: string) { update((s) => A.deleteClient(s, id)); },
     updateClient(id: string, patch: Partial<Client>) { update((s) => A.updateClient(s, id, patch)); },
     inviteBack(client: Client) { update((s) => A.inviteBack(s, client, todayNoon())); },
@@ -57,7 +60,10 @@ export function createCommands({ update, get, autosave }: CommandDeps) {
       if (!entry && !requireLicence('Adding people to your waitlist needs a licence.')) return;
       update(() => ({ panel: { kind: 'waitlist', entry } }));
     },
-    saveWait(draft: WaitlistEntry) { update((s) => A.saveWait(s, draft)); },
+    saveWait(draft: WaitlistEntry) {
+      if (!requireLicence('Editing the waitlist needs a licence.')) return;
+      update((s) => A.saveWait(s, draft));
+    },
     deleteWait(id: string) { update((s) => A.deleteWait(s, id)); },
     messageWaitlist(entry: WaitlistEntry, role: Role) { update((s) => A.messageWaitlist(s, entry, role)); },
 

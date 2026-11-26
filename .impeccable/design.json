@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-26T00:00:00Z",
+  "title": "Design System: Slate",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "cssVar": "--ink",
+        "tonalRamp": [
+          "oklch(15% 0.003 100)",
+          "oklch(25% 0.004 100)",
+          "oklch(35% 0.006 100)",
+          "oklch(45% 0.007 100)",
+          "oklch(55% 0.008 100)",
+          "oklch(70% 0.008 100)",
+          "oklch(85% 0.008 100)",
+          "oklch(95% 0.006 100)"
+        ]
+      },
+      "body": {
+        "role": "neutral",
+        "displayName": "Body",
+        "cssVar": "--body"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "cssVar": "--muted"
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Faint",
+        "cssVar": "--faint"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "cssVar": "--paper"
+      },
+      "hover": {
+        "role": "neutral",
+        "displayName": "Hover",
+        "cssVar": "--hover"
+      },
+      "rule-soft": {
+        "role": "neutral",
+        "displayName": "Rule soft",
+        "cssVar": "--rule-soft"
+      },
+      "track": {
+        "role": "neutral",
+        "displayName": "Track",
+        "cssVar": "--track"
+      },
+      "vermilion": {
+        "role": "primary",
+        "displayName": "Vermilion",
+        "cssVar": "--red",
+        "purpose": "Status: act now",
+        "tonalRamp": [
+          "oklch(22% 0.07 35)",
+          "oklch(32% 0.11 35)",
+          "oklch(42% 0.15 35)",
+          "oklch(52% 0.18 35)",
+          "oklch(60% 0.19 35)",
+          "oklch(72% 0.13 35)",
+          "oklch(85% 0.07 35)",
+          "oklch(95% 0.025 35)"
+        ]
+      },
+      "vermilion-text": {
+        "role": "primary",
+        "displayName": "Vermilion text",
+        "cssVar": "--red-text"
+      },
+      "saffron": {
+        "role": "primary",
+        "displayName": "Saffron",
+        "cssVar": "--amber",
+        "purpose": "Status: soon / waiting; brand mark, focus ring, accent action",
+        "tonalRamp": [
+          "oklch(25% 0.05 85)",
+          "oklch(35% 0.08 85)",
+          "oklch(48% 0.11 85)",
+          "oklch(60% 0.13 85)",
+          "oklch(78% 0.16 85)",
+          "oklch(85% 0.14 85)",
+          "oklch(91% 0.09 88)",
+          "oklch(96% 0.04 90)"
+        ]
+      },
+      "saffron-bright": {
+        "role": "primary",
+        "displayName": "Saffron bright",
+        "purpose": "Accent button hover"
+      },
+      "saffron-text": {
+        "role": "primary",
+        "displayName": "Saffron text",
+        "cssVar": "--amber-text"
+      },
+      "saffron-wash": {
+        "role": "primary",
+        "displayName": "Saffron wash",
+        "cssVar": "--amber-wash"
+      },
+      "ledger-green": {
+        "role": "primary",
+        "displayName": "Ledger Green",
+        "cssVar": "--green",
+        "purpose": "Status: fine / on track",
+        "tonalRamp": [
+          "oklch(22% 0.05 148)",
+          "oklch(32% 0.08 148)",
+          "oklch(42% 0.11 148)",
+          "oklch(54% 0.13 148)",
+          "oklch(64% 0.12 148)",
+          "oklch(75% 0.09 148)",
+          "oklch(87% 0.05 148)",
+          "oklch(96% 0.02 148)"
+        ]
+      },
+      "ledger-green-text": {
+        "role": "primary",
+        "displayName": "Ledger Green text",
+        "cssVar": "--green-text"
+      },
+      "parked-grey": {
+        "role": "neutral",
+        "displayName": "Parked Grey",
+        "cssVar": "--grey",
+        "purpose": "Status: parked / inactive"
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Site hero only (max 11ch)."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "App screen title; site section heads one step smaller."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Stat values and the number that answers the screen's question."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "App section heads on a 2px ink rule; panel titles at 28px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "App copy; site long-form at 16.5-19px, max 640px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field, stat and tag labels. Never uppercase."
+      }
+    },
+    "shadows": [
+      {
+        "name": "focus-ring",
+        "value": "0 0 0 3px var(--amber)",
+        "purpose": "Focus indicator on text fields. The only box-shadow in the system."
+      }
+    ],
+    "motion": [
+      {
+        "name": "panel-slide",
+        "value": "slide 0.22s ease (translateX(32px) + fade)",
+        "purpose": "Right-hand panel entrance."
+      },
+      {
+        "name": "scrim-fade",
+        "value": "fade 0.2s ease",
+        "purpose": "Panel backdrop; the phone More sheet uses 0.15s."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none; transition: none",
+        "purpose": "All motion removed under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "< 700px",
+        "purpose": "Top bar + bottom tabs (PHONE_MAX)."
+      },
+      {
+        "name": "rail",
+        "value": ">= 700px",
+        "purpose": "78px slim rail."
+      },
+      {
+        "name": "full",
+        "value": ">= 1100px",
+        "purpose": "228px sidebar (FULL_SIDEBAR_MIN)."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Default outlined action.",
+      "html": "<button class=\"ds-btn\">Chase</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border: 2px solid var(--ink, #111); border-radius: 0; background: transparent; color: var(--ink, #111); font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; } .ds-btn:hover { background: var(--hover, #ecece5); } .ds-btn:focus-visible { outline: 3px solid var(--amber, #f0b000); outline-offset: 2px; }"
+    },
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid ink action for the main step in a panel or review.",
+      "html": "<button class=\"ds-btn-primary\">Save client</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border: 2px solid var(--ink, #111); border-radius: 0; background: var(--ink, #111); color: #fff; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 15px; font-weight: 700; cursor: pointer; } .ds-btn-primary:hover { background: #2a2a27; } .ds-btn-primary:focus-visible { outline: 3px solid var(--amber, #f0b000); outline-offset: 2px; }"
+    },
+    {
+      "name": "Accent Button",
+      "kind": "button",
+      "refersTo": "button-accent",
+      "description": "The one buy/unlock action per view.",
+      "html": "<button class=\"ds-btn-accent\">Unlock Slate</button>",
+      "css": ".ds-btn-accent { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border: 2px solid var(--amber, #f0b000); border-radius: 0; background: var(--amber, #f0b000); color: var(--ink, #111); font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 15px; font-weight: 800; cursor: pointer; } .ds-btn-accent:hover { background: #ffbf1a; } .ds-btn-accent:focus-visible { outline: 3px solid var(--ink, #111); outline-offset: 2px; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Labelled field with hint; saffron ring on focus.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Client initials</span><input class=\"ds-input\" placeholder=\"e.g. JT\"><span class=\"ds-field-hint\">Initials expose less if a device is lost.</span></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; font-family: 'Schibsted Grotesk', system-ui, sans-serif; color: var(--ink, #111); } .ds-field-label { font-size: 13.5px; font-weight: 700; } .ds-field-hint { font-size: 13px; line-height: 1.45; color: var(--muted, #5a5a55); } .ds-input { width: 100%; min-height: 46px; padding: 0 12px; border: 2px solid var(--ink, #111); border-radius: 0; background: #fff; font: inherit; font-size: 16px; outline: none; } .ds-input:focus { box-shadow: 0 0 0 3px var(--amber, #f0b000); } .ds-input::placeholder { color: #9a9a93; }"
+    },
+    {
+      "name": "Status Tags",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Solid tone-filled status label; the tone is the state.",
+      "html": "<div class=\"ds-tags\"><span class=\"ds-tag ds-red\">Block ended</span><span class=\"ds-tag ds-amber\">Chase</span><span class=\"ds-tag ds-green\">On track</span><span class=\"ds-tag ds-grey\">Holding</span></div>",
+      "css": ".ds-tags { display: flex; flex-wrap: wrap; gap: 8px; } .ds-tag { display: inline-flex; align-items: center; min-height: 28px; padding: 0 9px; font-family: 'Schibsted Grotesk', system-ui, sans-serif; font-size: 13px; font-weight: 800; white-space: nowrap; } .ds-red { background: #d0391c; color: #fff; } .ds-amber { background: #f0b000; color: #111; } .ds-green { background: #2e8540; color: #fff; } .ds-grey { background: #dcdcd4; color: #33332f; }"
+    },
+    {
+      "name": "Sidebar Navigation",
+      "kind": "nav",
+      "refersTo": "nav-item-active",
+      "description": "Numbered nav items; current page is solid ink with a saffron number.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-item\" aria-current=\"page\"><span class=\"ds-nav-num\">01</span>This week<span class=\"ds-badge\">6</span></a><a class=\"ds-nav-item\"><span class=\"ds-nav-num\">02</span>Caseload</a><a class=\"ds-nav-item\"><span class=\"ds-nav-num\">03</span>Forecast</a></nav>",
+      "css": ".ds-nav { display: flex; flex-direction: column; gap: 2px; width: 200px; font-family: 'Schibsted Grotesk', system-ui, sans-serif; } .ds-nav-item { display: flex; align-items: center; gap: 10px; min-height: 42px; padding: 0 10px; font-size: 15.5px; font-weight: 600; color: var(--ink, #111); text-decoration: none; cursor: pointer; } .ds-nav-item:hover { background: var(--hover, #ecece5); } .ds-nav-item[aria-current='page'] { background: var(--ink, #111); color: #fff; } .ds-nav-num { width: 20px; font-size: 12.5px; font-weight: 700; color: var(--faint, #8a8a83); } .ds-nav-item[aria-current='page'] .ds-nav-num { color: var(--amber, #f0b000); } .ds-badge { margin-left: auto; display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 22px; padding: 0 5px; background: #d0391c; color: #fff; font-size: 12.5px; font-weight: 800; }"
+    },
+    {
+      "name": "Stat",
+      "kind": "custom",
+      "description": "Signature reading unit: 4px tone top rule, label, heavy figure, bar and sub-line.",
+      "html": "<div class=\"ds-stat\"><div class=\"ds-stat-label\">Slots used</div><div class=\"ds-stat-figure\"><span class=\"ds-stat-value\">7.5</span><span class=\"ds-stat-unit\">of 8</span></div><div class=\"ds-stat-track\"><div class=\"ds-stat-fill\" style=\"width:94%\"></div></div><div class=\"ds-stat-sub\">Room for one fortnightly client.</div></div>",
+      "css": ".ds-stat { max-width: 260px; padding-top: 10px; border-top: 4px solid #f0b000; font-family: 'Schibsted Grotesk', system-ui, sans-serif; color: var(--ink, #111); } .ds-stat-label { font-size: 14px; font-weight: 700; } .ds-stat-figure { display: flex; align-items: baseline; gap: 8px; margin-top: 6px; } .ds-stat-value { font-size: 56px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; color: #8a6200; } .ds-stat-unit { font-size: 16px; font-weight: 600; color: var(--muted, #5a5a55); } .ds-stat-track { height: 8px; margin-top: 10px; background: #dcdcd4; } .ds-stat-fill { height: 100%; background: #f0b000; } .ds-stat-sub { margin-top: 8px; font-size: 13.5px; line-height: 1.4; color: var(--muted, #5a5a55); }"
+    },
+    {
+      "name": "Action Row",
+      "kind": "custom",
+      "description": "Client row: tag, bold name with muted detail, outlined actions, 1px soft rule.",
+      "html": "<div class=\"ds-row\"><span class=\"ds-row-tag\">Decide now</span><div class=\"ds-row-body\"><div class=\"ds-row-name\">A.B.</div><div class=\"ds-row-detail\">Weekly · block ends Fri 4 Dec</div></div><button class=\"ds-row-btn\">Invite back</button></div>",
+      "css": ".ds-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 14px 0; border-bottom: 1px solid #d9d9d1; font-family: 'Schibsted Grotesk', system-ui, sans-serif; color: var(--ink, #111); } .ds-row-tag { display: inline-flex; align-items: center; min-height: 28px; padding: 0 9px; background: #d0391c; color: #fff; font-size: 13px; font-weight: 800; } .ds-row-body { flex: 1 1 180px; } .ds-row-name { font-size: 17px; font-weight: 700; } .ds-row-detail { margin-top: 2px; font-size: 14px; color: var(--muted, #5a5a55); } .ds-row-btn { min-height: 40px; padding: 0 14px; border: 2px solid #111; border-radius: 0; background: transparent; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; } .ds-row-btn:hover { background: #ecece5; } .ds-row-btn:focus-visible { outline: 3px solid #f0b000; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Slate",
+    "overview": "The Glance Rule. The defining job of this design is to be read and understood at a glance. If a user is confused on first look, the design has failed, however good it looks. Every other rule in this file serves this one, and it wins any conflict.\n\nA writing slate: a plain, ruled surface where only what matters gets marked. Everything starts as ink on warm paper, divided by firm black rules, and colour appears only when a client's status needs the practitioner. The calm comes from what's left out; the confidence comes from heavy type and hard lines.\n\nThe system is dense but never crowded. Screens read as ruled lists and big numbers, not cards and dashboards: a row per client, a 4px coloured top rule over each figure, a bold section head sitting on a 2px ink line. One typeface does all the work through weight and size alone. Corners are square everywhere, and depth is drawn with lines rather than shadows.\n\nThe same world runs the app and the marketing site, so a screenshot on the site and the live app are visibly the same object. The site turns the volume up (bigger display type, one full-bleed ink band) but adds no new vocabulary.",
+    "keyCharacteristics": [
+      "Understood at a glance: what needs attention, and the answer to the screen's question, are clear on first look.",
+      "Warm off-white paper, near-black ink, one grotesk at heavy weights.",
+      "Square corners (0px) on every element; no radius anywhere.",
+      "2px ink rules for structure, 1px soft rules between rows.",
+      "Colour is status, and status is colour: red, amber, green, grey, nothing else.",
+      "Big, tightly tracked numerals carry the meaning of a screen.",
+      "Flat: no shadows, no gradients, no blur."
+    ],
+    "rules": [
+      {
+        "name": "The Glance Rule",
+        "body": "The defining job of this design is to be read and understood at a glance. If a user is confused on first look, the design has failed, however good it looks. Every other rule in this file serves this one, and it wins any conflict.",
+        "section": "overview"
+      },
+      {
+        "name": "The Status Only Rule",
+        "body": "Red, amber and green mean act now, soon/waiting and fine. They are never decoration, never category colours, never chart series. If a new element is coloured, it must be because of a status.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tone Variable Rule",
+        "body": "Status colour is applied with `data-tone=\"red|amber|green|grey\"`, which sets `--tone`, `--tone-ink` and `--tone-text`. Components read those variables; they never hard-code a status hex.",
+        "section": "colors"
+      },
+      {
+        "name": "The Saffron Exception",
+        "body": "Saffron is the only status colour with a second job: brand mark, focus ring and the single accent action. Keep that accent to one button per view.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Face Rule",
+        "body": "Schibsted Grotesk only. Hierarchy is weight and size, never a second family, italics or all caps.",
+        "section": "typography"
+      },
+      {
+        "name": "The Heavy Number Rule",
+        "body": "The number that answers the screen's question (slots used, earliest start, the price) is the largest, heaviest thing near it, tracked tight at -0.04em or tighter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Drawn Depth Rule",
+        "body": "If something needs to sit above something else, give it a 2px ink edge or a scrim. Never a drop shadow.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Three Rules Rule",
+        "body": "Every line is 1px soft, 2px ink or 4px tone. A new border picks one of the three.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** test every screen with a first look: can someone say what needs them and what the main number means within a few seconds? If not, fix the design before anything else.",
+      "**Do** use `data-tone` and the `--tone` variables for every status colour.",
+      "**Do** keep every corner at 0px and every border at 1px soft, 2px ink or 4px tone.",
+      "**Do** let the answer to a screen's question be the biggest Figure-sized number on it.",
+      "**Do** separate rows with 1px rule-soft lines and sections with a 2px ink rule under a 22px/800 head.",
+      "**Do** keep fields at 16px text and interactive targets at 40px high or more (56px tabs on phone).",
+      "**Do** use Saffron for focus and for at most one accent action per view."
+    ],
+    "donts": [
+      "**Don't** use red, amber or green for decoration, categories, charts or branding (Saffron's mark/focus/accent roles excepted).",
+      "**Don't** add drop shadows, gradients, blur or rounded corners.",
+      "**Don't** introduce a second typeface, italics or uppercase labels.",
+      "**Don't** wrap content in floating cards; use ruled lists, stats and sections.",
+      "**Don't** let the site and the app drift apart: the site copies the app's tokens (`site/style.css`), so a token change lands in both."
+    ]
+  }
+}

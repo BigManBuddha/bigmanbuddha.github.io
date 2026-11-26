@@ -31,7 +31,8 @@ const SCREENS: Record<ViewKey, ComponentType> = {
 /** Top level: lock screen, or the current screen plus whatever is open on top of it. */
 export function App() {
   const { state } = useSlate();
-  if (state.locked) return <LockScreen />;
+  // Sample/trial data isn't client data, so trying Slate never asks for a PIN.
+  if (state.locked && state.licence !== 'trial') return <LockScreen />;
 
   const Screen = SCREENS[state.view];
   return (

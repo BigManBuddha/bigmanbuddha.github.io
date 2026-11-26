@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { cx } from '../../lib/cx';
 import { useSlate } from '../../state/SlateProvider';
 import { Button } from '../../ui/Button';
@@ -10,11 +11,22 @@ const STEPS = [
   { title: 'It stays on your device', text: 'No account, no cloud, nothing sent anywhere. Back up any time from the Backup screen.' },
 ];
 
-/** First-run welcome. */
+/** First-run welcome. Licensed users also choose whether Slate asks for a PIN; trial users never do. */
 export function Onboarding() {
   const { state, act } = useSlate();
   const trial = state.licence === 'trial';
-  const finishThen = (next?: () => void) => () => { act.finishOnboarding(); next?.(); };
+  const [usePin, setUsePin] = useState(false);
+  const [pin, setPin] = useState('');
+  const [error, setError] = useState('');
+
+  const finishThen = (next?: () => void) => async () => {
+    if (!trial && usePin) {
+      const problem = await act.setPin(pin);
+      if (problem) { setError(problem); return; }
+    }
+    act.finishOnboarding();
+    next?.();
+  };
 
   return (
     <div className={cx(styles.overlay, styles.onboarding)} role="dialog" aria-modal="true" aria-label="Welcome">
@@ -27,14 +39,45 @@ export function Onboarding() {
           </p>
         </div>
         <div className={styles.steps}>
-          {STEPS.map((s, i) => (
+          {STEPS.map((s) => (
             <div key={s.title} className={styles.step}>
-              <div className={styles.stepNum}>{String(i + 1).padStart(2, '0')}</div>
               <div className={styles.stepTitle}>{s.title}</div>
               <p className={styles.stepText}>{s.text}</p>
             </div>
           ))}
         </div>
+
+        {!trial && (
+          <fieldset className={styles.pinChoice}>
+            <legend className={styles.stepTitle}>Ask for a PIN when Slate opens?</legend>
+            <p className={styles.stepText}>A privacy screen for shared or unattended devices. You can change it any time in Settings.</p>
+            <div className={styles.choices}>
+              <label className={styles.choice}>
+                <input type="radio" name="pin-choice" checked={!usePin} onChange={() => { setUsePin(false); setError(''); }} />
+                No PIN
+              </label>
+              <label className={styles.choice}>
+                <input type="radio" name="pin-choice" checked={usePin} onChange={() => setUsePin(true)} />
+                Use a PIN
+              </label>
+              {usePin && (
+                <input
+                  className={styles.pinInput}
+                  value={pin}
+                  onChange={(e) => { setPin(e.target.value); setError(''); }}
+                  type="password"
+                  inputMode="numeric"
+                  autoComplete="new-password"
+                  placeholder="At least 4 digits"
+                  aria-label="New PIN"
+                  autoFocus
+                />
+              )}
+            </div>
+            {error && <p className={styles.error} role="alert">{error}</p>}
+          </fieldset>
+        )}
+
         {trial ? (
           <div className={styles.actions}>
             <Button size="lg" variant="primary" onClick={finishThen(act.seedSample)}>Explore with sample data</Button>

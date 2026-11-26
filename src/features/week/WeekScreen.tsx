@@ -81,7 +81,7 @@ export function WeekScreen() {
 
               {waitDue.length > 0 && (
                 <section>
-                  <SectionHead title="Waitlist check-ins" sub="Families not contacted for 2+ weeks." />
+                  <SectionHead title="Waitlist check-ins" sub="Not contacted for 2+ weeks." />
                   {waitDue.map(({ entry, days }) => (
                     <div key={entry.id} className={styles.line}>
                       <div>

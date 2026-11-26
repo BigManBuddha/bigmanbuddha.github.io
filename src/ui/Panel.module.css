@@ -63,3 +63,6 @@
 
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
 @keyframes slide { from { transform: translateX(32px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Read-only panel: native disabled fieldset, no visual frame of its own. */
+.readOnly { display: contents; margin: 0; padding: 0; border: 0; min-width: 0; }

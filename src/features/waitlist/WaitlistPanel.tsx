@@ -13,6 +13,7 @@ type Control = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
 export function WaitlistPanel({ entry }: { entry: WaitlistEntry | null }) {
   const { state, act, today } = useSlate();
   const [draft, setDraft] = useState<WaitlistEntry>(() => (entry ? { ...entry } : newWaitDraft(today)));
+  const sample = state.licence === 'trial';
   const isNew = !entry;
 
   const bind = (key: keyof WaitlistEntry) => ({
@@ -24,11 +25,18 @@ export function WaitlistPanel({ entry }: { entry: WaitlistEntry | null }) {
 
   return (
     <Panel
-      title={isNew ? 'Add to waitlist' : 'Edit waitlist entry'}
+      title={sample ? 'Sample data' : isNew ? 'Add to waitlist' : 'Edit waitlist entry'}
+      notice={sample && 'This is sample data, so it can\'t be edited. Buy Slate to add and edit your own clients.'}
+      readOnly={sample}
       width={520}
       onClose={act.closePanel}
       footer={(
-        <>
+        sample ? (
+          <>
+            <Button onClick={act.closePanel}>Close</Button>
+            <Button variant="primary" onClick={act.openLicence}>Buy or enter a licence key</Button>
+          </>
+        ) : <>
           {!isNew && <FooterStart><Button variant="danger" onClick={remove}>Remove</Button></FooterStart>}
           <Button onClick={act.closePanel}>Cancel</Button>
           <Button variant="primary" onClick={() => act.saveWait(draft)}>Save</Button>

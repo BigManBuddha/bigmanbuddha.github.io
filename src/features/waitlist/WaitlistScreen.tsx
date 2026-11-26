@@ -10,7 +10,7 @@ import screen from '../shared/Screen.module.css';
 
 const COLUMNS = columns('150px minmax(0, 1fr) 120px 110px auto');
 
-/** Families waiting for a space, coloured by how long since last contact. */
+/** People waiting for a space, coloured by how long since last contact. */
 export function WaitlistScreen() {
   const { state, act, today } = useSlate();
 
@@ -18,7 +18,7 @@ export function WaitlistScreen() {
     <div className={cx(screen.screen, screen.tight)} data-screen-label="Waitlist">
       <PageHeader
         title="Waitlist"
-        sub="Families waiting for a space. Yellow after 14 days without contact, red after 21."
+        sub="People waiting for a space. Yellow after 14 days without contact, red after 21."
         actions={<Button variant="primary" onClick={() => act.openWaitlist(null)}>+ Add to waitlist</Button>}
       />
 

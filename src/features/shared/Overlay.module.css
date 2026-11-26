@@ -59,7 +59,6 @@
 
 .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 20px 32px; }
 .step { padding-top: 12px; border-top: 2px solid var(--ink); }
-.stepNum { font-size: 40px; font-weight: 800; letter-spacing: -0.04em; line-height: 1; }
 .stepTitle { margin-top: 10px; font-size: 18px; font-weight: 800; }
 .stepText { margin-top: 4px; font-size: 15px; line-height: 1.5; color: var(--muted); }
 
@@ -81,3 +80,10 @@
 .error { font-size: 15px; font-weight: 700; color: var(--red-text); }
 
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+
+/* First-run PIN choice */
+.pinChoice { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 16px 0 0; border: 0; border-top: 2px solid var(--ink); }
+.pinChoice legend { float: left; width: 100%; padding: 0; }
+.choices { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; min-height: 48px; }
+.choice { display: inline-flex; align-items: center; gap: 10px; min-height: 40px; font-size: 16px; font-weight: 700; cursor: pointer; }
+.choice input { width: 20px; height: 20px; margin: 0; accent-color: var(--ink); }
